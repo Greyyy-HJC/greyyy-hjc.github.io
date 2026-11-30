@@ -11,7 +11,7 @@ The current archive's original names, canonical names, and hashes are recorded i
 
 Posters remain separate from slides. The NeurIPS 2025 poster is already published at `notes/NIPS_ml4ps_2025.pdf` and linked from Publications; its duplicate upload was removed after hash verification.
 
-Before publishing, check every local PDF link, build the website with `bash run_build.sh`, and synchronize `../Jinchen_CV/TALKS.md`. Rebuild all CVs and copy the academic English PDF to `notes/Jinchen_CV_updated.pdf` whenever CV sources change.
+Before publishing, check every local PDF link, build the website with `bash run_build.sh`, and synchronize `../CV_source/TALKS.md`. Rebuild all CVs and copy the academic English PDF to `notes/Jinchen_CV_updated.pdf` whenever CV sources change.
 
 The SciDAC 2026 PI Meeting poster is archived separately as `notes/2026-08-scidac-poster-jinchen-he.pdf`. Its August 4–6 date range describes the meeting, not a separately confirmed personal presentation date. The LaMET 2024 talk date is August 14, 2024, verified against the official contribution record; the PDF title page retains its original July label.
 
