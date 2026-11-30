@@ -130,5 +130,17 @@
     "target": "slides/2026-04-15-argonne-student-lunch-jinchen-he.pdf",
     "sha256": "e8a06ef6dcacffa183aece05124efff1208c9f0d0d510f9a6eb1c5d8d848355e",
     "action": "archive"
+  },
+  {
+    "source": "QCD_Jinchen.html",
+    "target": "slides/2026-12-01-qcd-eic-jinchen-he.html",
+    "sha256": "172d8a98376dd453c5f84d270d34dd83f380296b78969701ce4ab8b625b80c50",
+    "action": "archive"
+  },
+  {
+    "source": "Jinchen_HE_v1.pdf",
+    "target": "slides/2026-10-02-mwtgt-jinchen-he.pdf",
+    "sha256": "144dc96e019f4cd84ec1cc153922c5e31e10c96a4cb873a7332c920289ba65eb",
+    "action": "archive"
   }
 ]
