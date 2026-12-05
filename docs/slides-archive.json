@@ -132,9 +132,9 @@
     "action": "archive"
   },
   {
-    "source": "QCD_Jinchen.html",
+    "source": "QCD_Jinchen_v2.html",
     "target": "slides/2026-12-01-qcd-eic-jinchen-he.html",
-    "sha256": "172d8a98376dd453c5f84d270d34dd83f380296b78969701ce4ab8b625b80c50",
+    "sha256": "8928abdd4e78c3eb1447be074910851107c44ab336bd15050a142bbe9b06283a",
     "action": "archive"
   },
   {

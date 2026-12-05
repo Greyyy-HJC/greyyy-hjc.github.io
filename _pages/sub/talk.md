@@ -9,17 +9,17 @@
 - *2025.10.15* "3D Imaging of the Pion on a Fine Lattice", CFNS Seminar, Stony Brook University, Stony Brook, NY, U.S. [\[slides\]](/slides/2025-10-15-cfns-seminar-jinchen-he.pdf)
 - *2025.04* "Effective Field Theory for Positronium in Relativistic Motion", Nuclear Theory Seminar, University of Maryland, College Park, MD, U.S. [\[slides\]](/slides/2025-04-17-umd-nuclear-theory-seminar-jinchen-he.pdf)
 
+<span id='plenary-talks'></span>
+
 ## Invited Talks
 
+- *2026.12.01* "Benchmarking lattice QCD calculations of the proton PDF from large-momentum effective theory", [QCD and Hadron Structure in the EIC Era](https://indico.phy.anl.gov/event/69/overview), Chicago, IL, U.S. [\[slides (HTML)\]](/slides/2026-12-01-qcd-eic-jinchen-he.html)
 - *2025.06* "3D Imaging of the Pion on a Fine Lattice", CIPANP 2025, University of Wisconsin-Madison, Madison, WI, U.S. [\[slides\]](/slides/2025-06-12-cipanp-jinchen-he.pdf)
 - *2024.04* "3D Imaging of the Pion on a Fine Lattice", USQCD All-Hands Meeting 2024 (Online). [\[slides\]](/slides/2024-04-19-usqcd-all-hands-jinchen-he.pdf)
 - *2023.06* "Unpolarized Nucleon TMDPDFs from LQCD", TMD workshop 2023, Stony Brook University, Stony Brook, NY, U.S.
 
-<span id='plenary-talks'></span>
-
 ## Contributed Talks
 
-- *2026.12.01 (scheduled)* "Benchmarking lattice QCD calculations of the proton PDF from large-momentum effective theory", [QCD and Hadron Structure in the EIC Era](https://indico.phy.anl.gov/event/69/overview), Chicago, IL, U.S. [\[slides (HTML)\]](/slides/2026-12-01-qcd-eic-jinchen-he.html)
 - *2026.10.02* "LaMET-Agent: an agent framework for large-momentum effective theory analysis", [The 37th Midwest Theory Get Together (MWTGT 2026)](https://indico.phy.anl.gov/event/68/overview), Argonne National Laboratory, Lemont, IL, U.S. [\[slides (PDF)\]](/slides/2026-10-02-mwtgt-jinchen-he.pdf)
 - *2026.07.28* "Proton TMDPDFs from Lattice QCD: Spin Dependence of the Non-perturbative Transverse Structure", [Lattice 2026](https://indico.global/event/16565/), University of Maryland, College Park, MD, U.S. [\[slides\]](/slides/2026-07-28-lattice-jinchen-he.pdf)
 - *2026.07.22* "Proton TMDPDFs from Lattice QCD: Spin Dependence of the Non-perturbative Transverse Structure", [Division of Particles and Fields (DPF) 2026](https://indico.fnal.gov/event/72820/), Fermilab, Batavia, IL, U.S. [\[slides\]](/slides/2026-07-22-dpf-jinchen-he.pdf)
