@@ -9,7 +9,7 @@
 | 首页介绍及 CV 下载入口 | `_pages/main.md` |
 | 教育和任职 | `_pages/sub/edu.md` |
 | 研究介绍 | `_pages/sub/research.md` |
-| 新闻及状态更新 | `_data/news.yml`（按日期倒序展示最新四条）、`_pages/sub/news.md` |
+| 新闻及状态更新 | `_data/news.yml`（首页共五条，按日期倒序；JointTex 设为 `permanent: true`，常驻占一条）、`_pages/sub/news.md` |
 | 论文展示入口 | `_pages/sub/pub.md`、`_includes/inspire_publications.html` |
 | INSPIRE 论文快照与个人材料链接 | `_data/inspire_publications.json`、`_data/publication_extras.json` |
 | 报告 | `_pages/sub/talk.md` |

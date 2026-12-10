@@ -1,3 +1,9 @@
+- date: "2026-12"
+  title: National Labs Agentic AI Training
+  text: >-
+    I completed the University of Chicago Data Science Institute’s Fall 2026 training in agentic AI.
+    <a class="news-certificate-link" href="/images/national-labs-agentic-ai-training-2026.webp"><img src="/images/national-labs-agentic-ai-training-2026-thumb.webp" width="176" height="136" loading="lazy" decoding="async" alt="View Jinchen He’s certificate of completion for the National Labs Agentic AI Training"></a>
+
 - date: "2026-11"
   title: New Preprint
   text: >-
@@ -10,6 +16,7 @@
 
 - date: "2026-08"
   title: JointTex
+  permanent: true
   text: >-
     We recently built an AI-native alternative to Overleaf that makes it easier and cheaper to write papers together. Try all the advanced features for free. <a href="https://jointtex.com/"><img class="jointtex-logo" src="/images/jointtex-logo.png" alt="Try JointTex" width="144" height="40"></a>
 
