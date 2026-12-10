@@ -23,7 +23,7 @@
     </div>
     {% if item.image %}
     <a class="news-entry__image" href="{{ item.image.href | escape }}">
-      <img src="{{ item.image.src | escape }}" alt="{{ item.image.alt | escape }}" width="{{ item.image.width }}" height="{{ item.image.height }}" style="aspect-ratio: {{ item.image.width }} / {{ item.image.height }}" loading="lazy" decoding="async">
+      <img src="{{ item.image.src | escape }}" alt="{{ item.image.alt | escape }}" width="{{ item.image.width }}" height="{{ item.image.height }}" loading="lazy" decoding="async">
     </a>
     {% endif %}
   </li>
