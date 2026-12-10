@@ -2,6 +2,8 @@
 
 # 📰 News & Updates
 
+- **2026.12 · JointTex** — We recently built an AI-native alternative to Overleaf that makes it easier and cheaper to write papers together. Even the free plan includes tracked changes and full version history. [Try JointTex](https://jointtex.com/).
+
 - **2026.11 · New Preprint**: Our lattice QCD study of the unpolarized proton parton distribution at physical quark masses and large momenta is available on [arXiv:2611.12730](https://arxiv.org/abs/2611.12730).
 
 - **2026.10.05 · Published in JHEP**: Our paper, “Nucleon parton distribution functions from boosted correlations in the Coulomb gauge,” has been published in [JHEP 10 (2026) 041](https://doi.org/10.1007/JHEP10(2026)041). [\[arXiv:2602.11283\]](https://arxiv.org/abs/2602.11283)
