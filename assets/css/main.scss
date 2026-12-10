@@ -144,37 +144,3 @@ h1:before, .anchor:before {
     vertical-align: middle;
     border-radius: 5px;
 }
-
-.news-certificate {
-    display: flex;
-    align-items: center;
-    gap: 1em;
-    margin: 1em 0;
-
-    p {
-        flex: 1;
-        margin: 0;
-    }
-
-    .news-certificate__image {
-        flex: 0 0 180px;
-        max-width: 180px;
-    }
-
-    img {
-        display: block;
-        width: 100%;
-        height: auto;
-        border: 1px solid $border-color;
-    }
-
-    @media (max-width: 600px) {
-        display: block;
-
-        .news-certificate__image {
-            display: block;
-            max-width: 140px;
-            margin-top: 0.75em;
-        }
-    }
-}
