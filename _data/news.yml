@@ -1,8 +1,3 @@
-- date: "2026-12"
-  title: JointTex
-  text: >-
-    We recently built an AI-native alternative to Overleaf that makes it easier and cheaper to write papers together. Try all the advanced features for free. <a href="https://jointtex.com/"><img class="jointtex-logo" src="/images/jointtex-logo.png" alt="Try JointTex" width="144" height="40"></a>
-
 - date: "2026-11"
   title: New Preprint
   text: >-
@@ -17,3 +12,8 @@
   title: New Position
   text: >-
     I joined the theory group at Fermilab as a Fixed Term Full time Research Associate in August 2026, working on lattice QCD and AI for physics.
+
+- date: "2026-08"
+  title: JointTex
+  text: >-
+    We recently built an AI-native alternative to Overleaf that makes it easier and cheaper to write papers together. Try all the advanced features for free. <a href="https://jointtex.com/"><img class="jointtex-logo" src="/images/jointtex-logo.png" alt="Try JointTex" width="144" height="40"></a>
