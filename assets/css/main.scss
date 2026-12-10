@@ -137,6 +137,14 @@ h1:before, .anchor:before {
     }
 }
 
+.jointtex-logo {
+    width: 144px;
+    height: 40px;
+    object-fit: cover;
+    vertical-align: middle;
+    border-radius: 5px;
+}
+
 .news-certificate {
     display: flex;
     align-items: center;
