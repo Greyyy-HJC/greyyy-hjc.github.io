@@ -1,4 +1,9 @@
 <script src="assets/js/main.min.js"></script>
+<script>
+  $("#site-nav").on("click", "a", function () {
+    $("#site-nav button.close").trigger("click");
+  });
+</script>
 
 {% include analytics.html %}
 {% include fetch_inspire_publications.html %}

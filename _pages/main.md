@@ -35,6 +35,8 @@ I am Jinchen He, a Fixed Term Full time Research Associate in the theory group a
 
 {% include_relative sub/research.md %}
 
+{% include_relative sub/fancy.md %}
+
 {% include_relative sub/news.md %}
 
 {% include_relative sub/pub.md %}
@@ -42,5 +44,3 @@ I am Jinchen He, a Fixed Term Full time Research Associate in the theory group a
 {% include_relative sub/talk.md %}
 
 {% include_relative sub/edu.md %}
-
-{% include_relative sub/fancy.md %}

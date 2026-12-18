@@ -6,6 +6,9 @@ main:
   - title: "Research Interests"
     url: "#-research-interests"
 
+  - title: "Fancy"
+    url: "#-fancy"
+
   - title: "News"
     url: "#-news"
 
@@ -20,6 +23,3 @@ main:
 
   - title: "Notes"
     url: "#-notes"
-
-  - title: "Fancy"
-    url: "#-fancy"
