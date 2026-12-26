@@ -4,17 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#271719">
-  <meta name="description" content="20 种现实猛兽、你的分身与原创幻想角色自由配对，独立调整双方体重，在三维像素斗兽场展开对决。">
+  <meta name="description" content="在落日、月夜和雪山中自由对决。自选 24 名角色、调节体重、布置战术，挑战三关擂台赛。">
   <link rel="icon" href="./mark.svg">
   <title>斗兽场 · COLOSSEUM</title>
-   <script type="module" crossorigin src="./assets/index-C4itX5F4.js"></script>
-   <link rel="stylesheet" crossorigin href="./assets/index-Cswe9i6D.css">
+   <script type="module" crossorigin src="./assets/index-B-ZCv47E.js"></script>
+   <link rel="stylesheet" crossorigin href="./assets/index-iWhaPDI5.css">
  </head>
  <body data-mode="setup">
   <main id="game">
    <div id="view"><canvas id="world" aria-label="三维斗兽场"></canvas><div class="shade"></div></div>
    <header id="header">
     <div class="brand"><img src="./mark.svg" alt=""><div><h1>斗兽场</h1><small>COLOSSEUM</small></div></div>
+    <div id="modes">
+     <button id="venue" class="mode" aria-label="切换场地"></button>
+     <button id="strategy" class="mode"><i data-icon="sliders-horizontal"></i>战术<span id="planDot" hidden></span></button>
+     <button id="challenge" class="mode"><i data-icon="trophy"></i>挑战赛</button>
+    </div>
     <nav>
      <button id="history" class="tool"><i data-icon="History"></i><span>对战记录</span></button>
      <button id="audio" class="tool" aria-label="关闭声音" title="关闭声音"><i data-icon="Volume2"></i></button>
@@ -45,6 +50,8 @@
    </div>
    <section id="playback" hidden>
     <div class="life" id="bars"><div><strong id="ally">我的分身</strong><meter min="0" max="100" value="100"></meter><progress max="100" value="100"></progress></div><output id="clock"></output><div><strong id="foe"></strong><meter min="0" max="100" value="100"></meter><progress max="100" value="100"></progress></div></div>
+    <div id="bout"></div>
+    <div id="impact-left" class="impact"></div><div id="impact-right" class="impact"></div>
     <div id="comment"></div>
     <div id="transport" class="frame">
      <button id="exit" aria-label="退出对决" title="退出对决"><i data-icon="LogOut"></i></button>
