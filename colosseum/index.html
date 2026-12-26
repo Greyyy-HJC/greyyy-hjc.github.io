@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#271719">
-  <meta name="description" content="在落日、月夜和雪山中自由对决。自选 24 名角色、调节体重、布置战术，挑战三关擂台赛。">
+  <meta name="description" content="在落日、月夜和雪山中自由对决。亲自操作 24 名角色，调节体重，闪避反击，挑战三关擂台赛。">
   <link rel="icon" href="./mark.svg">
   <title>斗兽场 · COLOSSEUM</title>
-   <script type="module" crossorigin src="./assets/index-B-ZCv47E.js"></script>
-   <link rel="stylesheet" crossorigin href="./assets/index-iWhaPDI5.css">
+   <script type="module" crossorigin src="./assets/index-A2Z4-27k.js"></script>
+   <link rel="stylesheet" crossorigin href="./assets/index-tt3Ge_kq.css">
  </head>
  <body data-mode="setup">
   <main id="game">
@@ -17,6 +17,7 @@
     <div class="brand"><img src="./mark.svg" alt=""><div><h1>斗兽场</h1><small>COLOSSEUM</small></div></div>
     <div id="modes">
      <button id="venue" class="mode" aria-label="切换场地"></button>
+     <button id="practice" class="mode"><i data-icon="target"></i>训练</button>
      <button id="strategy" class="mode"><i data-icon="sliders-horizontal"></i>战术<span id="planDot" hidden></span></button>
      <button id="challenge" class="mode"><i data-icon="trophy"></i>挑战赛</button>
     </div>
@@ -45,7 +46,10 @@
       <button id="random"><i data-icon="dices"></i>随机体重</button>
       <button id="shuffle"><i data-icon="shuffle"></i>随机对阵</button>
      </div>
-     <div class="launch"><button class="primary" id="begin"><i data-icon="swords"></i>开始对决</button><span>自动战斗 <em>◆</em> 限时 60 秒</span></div>
+     <div class="launch">
+      <button class="primary" id="manual"><i data-icon="gamepad-2"></i>亲自上场</button>
+      <button class="ghost" id="begin"><i data-icon="swords"></i>自动对决</button>
+     </div>
     </section>
    </div>
    <section id="playback" hidden>
@@ -62,6 +66,7 @@
      <button id="hide" title="隐藏界面" aria-label="隐藏界面"><i data-icon="EyeOff"></i></button>
     </div>
    </section>
+   <section id="handpad" aria-label="手动对战"></section>
    <button id="show" class="tool" aria-label="显示界面" hidden><i data-icon="Eye"></i></button>
    <div id="toast" role="status"></div>
    <div id="wait">正在进入斗兽场…</div>
