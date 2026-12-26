@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#271719">
+  <meta name="description" content="输入身高体重，缩放猛兽的体型，在日落下的像素斗兽场观看自己的分身挑战雄狮、野猪、棕熊与熔角兽。">
+  <link rel="icon" href="./mark.svg">
+  <title>斗兽场 · COLOSSEUM</title>
+   <script type="module" crossorigin src="./assets/index-0VwrZLgZ.js"></script>
+   <link rel="stylesheet" crossorigin href="./assets/index-DgnThQMN.css">
+ </head>
+ <body data-mode="setup">
+  <main id="game">
+   <div id="view"><canvas id="world" aria-label="三维斗兽场"></canvas><div class="shade"></div></div>
+   <header id="header">
+    <div class="brand"><img src="./mark.svg" alt=""><div><h1>斗兽场</h1><small>COLOSSEUM</small></div></div>
+    <nav>
+     <button id="history" class="tool"><i data-icon="History"></i><span>对战记录</span></button>
+     <button id="audio" class="tool" aria-label="关闭声音" title="关闭声音"><i data-icon="Volume2"></i></button>
+     <button id="gear" class="tool" aria-label="设置" title="设置"><i data-icon="Settings"></i></button>
+     <button id="full" class="tool" aria-label="切换全屏" title="切换全屏"><i data-icon="Maximize"></i></button>
+    </nav>
+   </header>
+   <div id="setup">
+    <div class="ruler" id="ruler" aria-hidden="true"></div>
+    <button class="nameplate" id="myself" title="编辑身体数据"><strong>我的分身<i data-icon="Pencil"></i></strong><span id="mySize"></span><b></b></button>
+    <div class="nameplate" id="opponent"><strong id="name"></strong><span id="theirSize"></span><b></b></div>
+    <div id="versus" aria-label="对决">
+     <svg viewBox="0 0 78 40" shape-rendering="crispEdges" aria-hidden="true"><defs><linearGradient id="vsColor" x2="0" y2="1"><stop stop-color="#fff4ac"/><stop offset=".45" stop-color="#ffc14a"/><stop offset=".5" stop-color="#ff9827"/><stop offset="1" stop-color="#f8541f"/></linearGradient><path id="glyph" d="M10 6h10l3 18L34 6h10L25 33h-9zM47 6h23l-5 7H49l-1 4h12l4 4-4 8-4 4H32l5-7h15l2-4H42l-4-4 4-8z"/></defs>
+     <use href="#glyph" y="2" stroke="#2c1010" stroke-width="6"/><use href="#glyph" stroke="#321717" stroke-width="4" fill="url(#vsColor)"/>
+     <path fill="#ffe791" d="M10 6h10v2H10zM34 6h10v2H34zM47 6h23v2H47z"/></svg>
+    </div>
+    <section id="dock" class="frame">
+     <div class="rack"><h2><i data-icon="PawPrint"></i>选择对手</h2><div id="animals"></div></div>
+     <div class="mass">
+      <div class="massTitle"><h2><i data-icon="Weight"></i><label for="mass">对手体重</label></h2>
+       <div class="stepper"><button id="minus" aria-label="减少一公斤"><i data-icon="Minus"></i></button><label class="readout"><input id="mass" type="number" inputmode="decimal" min="5" max="500" step=".1" value="200"><span>kg</span></label><button id="plus" aria-label="增加一公斤"><i data-icon="Plus"></i></button></div>
+      </div>
+      <div class="track"><span>5</span><input id="scale" aria-label="调整对手体重（公斤）" type="range" step="1" min="5" max="500" value="200"><span>500</span></div>
+      <div class="presets"><button id="equal"><i data-icon="Equal"></i>与我同重</button><button id="reset"><i data-icon="RotateCcw"></i>恢复原重</button><button id="random"><i data-icon="Dices"></i>随机体重</button></div>
+     </div>
+     <div class="launch"><button class="primary" id="begin"><i data-icon="Swords"></i>开始对决</button><span>自动战斗 <em>◆</em> 限时 60 秒</span></div>
+    </section>
+   </div>
+   <section id="playback" hidden>
+    <div class="life" id="bars"><div><strong>我的分身</strong><meter min="0" max="100" value="100"></meter><progress max="100" value="100"></progress></div><output id="clock"></output><div><strong id="foe"></strong><meter min="0" max="100" value="100"></meter><progress max="100" value="100"></progress></div></div>
+    <div id="comment"></div>
+    <div id="transport" class="frame">
+     <button id="exit" aria-label="退出对决" title="退出对决"><i data-icon="LogOut"></i></button>
+     <button id="pause" aria-label="暂停或播放"><i data-icon="Pause"></i></button>
+     <output id="time"></output><input id="seek" type="range" min="0" max="60" value="0" step=".0166667" aria-label="回放进度">
+     <button id="rate">1×</button>
+     <button id="orbit"><i data-icon="Orbit"></i><span>自由视角</span></button>
+     <button id="hide" title="隐藏界面" aria-label="隐藏界面"><i data-icon="EyeOff"></i></button>
+    </div>
+   </section>
+   <button id="show" class="tool" aria-label="显示界面" hidden><i data-icon="Eye"></i></button>
+   <div id="toast" role="status"></div>
+   <div id="wait">正在进入斗兽场…</div>
+  </main>
+  <dialog id="dialog" class="frame"><div id="content"></div></dialog>
+ </body>
+</html>
