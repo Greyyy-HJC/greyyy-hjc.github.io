@@ -141,6 +141,35 @@ h1:before, .anchor:before {
     scroll-margin-top: 1.5em;
 }
 
+.fancy-game {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em 1em;
+    align-items: center;
+
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.4em;
+        min-height: 46px;
+        margin: 0;
+        background: #542621;
+
+        &:hover, &:focus-visible {
+            background: #78361c;
+        }
+
+        @media (max-width: 30em) {
+            width: 100%;
+        }
+    }
+
+    > span {
+        flex: 1 1 18em;
+    }
+}
+
 .qcd-atlas {
     summary {
         cursor: pointer;

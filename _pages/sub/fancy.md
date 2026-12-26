@@ -1,6 +1,11 @@
 # 🤯 Fancy
 {: #-fancy}
 
+<p class="fancy-game">
+  <a class="btn" href="/colosseum/"><img src="/colosseum/mark.svg" width="30" height="25" alt=""> Play Colosseum · <span lang="zh-CN">斗兽场</span></a>
+  <span>Could your avatar beat a 30 kg lion? Change the lion’s weight and watch the duel in 3D.</span>
+</p>
+
 - **[QCD Atlas](/QCD-Atlas.html)** — Compare the kinematic reach of lattice QCD and the Electron-Ion Collider.
   <details class="qcd-atlas">
     <summary>Explore on this page</summary>
