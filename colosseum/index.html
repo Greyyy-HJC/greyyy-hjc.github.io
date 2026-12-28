@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#271719">
-  <meta name="description" content="在落日、月夜和雪山中自由对决。亲自操作 25 名角色，调节体重，闪避反击，挑战三关擂台赛。">
+  <meta name="description" content="在落日、月夜和雪山中自由对决。亲自操作 29 名角色，调节体重，闪避反击，挑战三关擂台赛。">
   <link rel="canonical" href="https://jinchen.space/colosseum/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
@@ -17,18 +17,18 @@
   <meta property="og:image:alt" content="月夜斗兽场上，东北虎与非洲雄狮迎面对峙。你能连过三关吗？">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="./mark.svg">
-  <title>斗兽场 · COLOSSEUM</title>
-   <script type="module" crossorigin src="./assets/index-Cb0Lj8_h.js"></script>
-   <link rel="stylesheet" crossorigin href="./assets/index-DmMFaqRy.css">
+  <title>山海斗兽 · SH-01</title>
+   <script type="module" crossorigin src="./assets/index-uAx84bsE.js"></script>
+   <link rel="stylesheet" crossorigin href="./assets/index-xqydrVrH.css">
  </head>
  <body data-mode="setup">
   <main id="game">
    <div id="view"><canvas id="world" aria-label="三维斗兽场"></canvas><div class="shade"></div></div>
    <header id="header">
-    <div class="brand"><img src="./mark.svg" alt=""><div><h1>斗兽场</h1><small>COLOSSEUM</small></div></div>
+    <button id="shanhai" class="brand" aria-label="山海斗兽，进入吞噬试炼"><img src="./mark.svg" alt=""><span>山海斗兽<small>吞噬试炼 ▸</small></span></button>
     <div id="modes">
      <button id="venue" class="mode" aria-label="切换场地"></button>
-     <button id="practice" class="mode"><i data-icon="target"></i>训练</button>
+     <button id="practice" class="mode"><i data-icon="target"></i>新手训练</button>
      <button id="strategy" class="mode"><i data-icon="sliders-horizontal"></i>战术<span id="planDot" hidden></span></button>
      <button id="challenge" class="mode"><i data-icon="trophy"></i>挑战赛</button>
     </div>
@@ -59,13 +59,13 @@
       <button id="shuffle"><i data-icon="shuffle"></i>随机对阵</button>
      </div>
      <div class="launch">
-      <button class="primary" id="manual"><i data-icon="gamepad-2"></i>亲自上场</button>
+      <button class="primary" id="manual"><i data-icon="gamepad-2"></i><b>亲自上场<small id="manualHint" hidden>强敌 · 你控制左方</small></b></button>
       <button class="ghost" id="begin"><i data-icon="swords"></i>自动对决</button>
      </div>
     </section>
    </div>
    <section id="playback" hidden>
-    <div class="life" id="bars"><div><strong id="ally">我的分身</strong><meter min="0" max="100" value="100"></meter><progress max="100" value="100"></progress></div><output id="clock"></output><div><strong id="foe"></strong><meter min="0" max="100" value="100"></meter><progress max="100" value="100"></progress></div></div>
+    <div class="life" id="bars"><div><strong id="ally">我的分身</strong><meter min="0" max="100" value="100"></meter><progress max="100" value="100"></progress><span id="condition" hidden><b id="energy"></b><span id="actionState"></span></span></div><output id="clock"></output><div><strong id="foe"></strong><meter min="0" max="100" value="100"></meter><progress max="100" value="100"></progress></div></div>
     <div id="bout"></div>
     <div id="impact-left" class="impact"></div><div id="impact-right" class="impact"></div>
     <div id="comment"></div>
