@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ea">
+  <meta name="description" content="《山海经·吞噬》iOS 游戏支持。通过邮件报告问题、咨询玩法或提出功能建议。">
+  <title>山海经·吞噬 — iOS 游戏支持</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0; padding: clamp(16px, 7vh, 80px) 14px;
+      background: #f4f3ea; color: #173d3c;
+      font: 1rem/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    }
+    main {
+      max-width: 640px; margin: auto; background: #fffef9;
+      border: 1px solid #d5dcd1; border-radius: 16px; overflow: hidden;
+      box-shadow: 0 12px 36px rgba(34,63,51,.06);
+    }
+    header, section { padding: clamp(20px, 5vw, 38px) }
+    header {
+      position: relative; isolation: isolate; padding-bottom: clamp(64px, 14vw, 96px);
+      background: linear-gradient(#edf2e9, #fbf2d9);
+    }
+    .landscape { width: 100%; height: auto; position: absolute; inset: auto 0 0; z-index: -1 }
+    .label { display: flex; gap: 10px; align-items: center; color: #425f55; font-size: .875rem; letter-spacing: .06em }
+    .seal { width: 26px; height: 26px }
+    h1 { margin: .35em 0 0; font: 700 clamp(1.7rem, 6.2vw, 2.75rem)/1.35 "Songti SC", "Noto Serif CJK SC", serif; letter-spacing: .04em; text-wrap: balance }
+    h2 { font-size: 1.25rem; line-height: 1.5; margin: 0 }
+    p, ul { color: #425a54; margin: 8px 0 0 }
+    .mail { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 20px; margin-top: 20px }
+    a {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px;
+      padding: 10px 21px; border-radius: 8px; color: #fff; background: #145952; text-decoration: none; font-weight: 600;
+    }
+    a:hover { background: #0b423d }
+    a:focus-visible { outline: 3px solid #b84225; outline-offset: 4px }
+    address { font: 1rem/1.5 system-ui, sans-serif; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all }
+    aside { border-top: 1px solid #e0e5dc; margin-top: 26px; padding-top: 22px }
+    h3 { margin: 0; font-size: 1rem }
+    ul { padding-left: 1.25em; font-size: .9375rem }
+    li + li { margin-top: 5px }
+    li::marker { color: #b04e32 }
+    @media (max-width: 510px) {
+      a { width: 100% }
+      .mail { justify-content: center }
+      .landscape { width: 113%; left: -13% }
+    }
+    @media (max-width: 360px) { .landscape { width: 100%; left: 0 } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="label">
+        <svg class="seal" viewBox="0 0 28 28" aria-hidden="true">
+          <rect width="28" height="28" rx="5" fill="#ae472f"/>
+          <path d="M5 8v9h18V8M14 4v13M5 22q4-2 9 0t9 0" fill="none" stroke="#fff8e9" stroke-width="2.1"/>
+        </svg>
+        iOS 游戏支持
+      </div>
+      <h1>山海经·吞噬</h1>
+      <svg class="landscape" viewBox="0 0 640 188" aria-hidden="true">
+        <circle cx="528" cy="70" r="32" fill="#df724c"/>
+        <path fill="#fff7df" d="M474 72h53l17 3h-46zm48 9h68l-15 3h-48z"/>
+        <path fill="#c5d4c5" d="M0 134l55-9 19 6 58-8 56 12 53-7 23 2 45-19 22 7 52-36 11-1 19-17 12 6 9-5 31 24 25 9 14-7 35 7 50-40 27 6 24-11v135H0z"/>
+        <path fill="#8fafa1" d="M0 143l85-5 54 10 37-6 42 2 63-9 31-14 15 2 27-15 12 4 14-5 41 14 52-24 12 4 21-8 17 11 19-3 42-29 16-7 13 3 27-20v140H0z"/>
+        <path fill="#527f74" d="M0 137l42-3 64 18 92 12h84l80-17 33-14 21-2 34-16 20-2 22 7 23-1 32-17 21-3 35-27 12 1 25-25v140H0z"/>
+        <path fill="#dbe4d8" d="M0 154h375l-60 8 105 4 52 22H0z"/>
+        <path fill="#f8f1d9" d="M152 157h136l-16 2h-94zm98 10h101l-38 2h-44zm-32 9h159l-59 3h-66z"/>
+        <path fill="#23594f" d="M0 139l34 8 27 10 37 2 57 15 41 5 24 9H0zm640-57-25 17-10 1-38 25-29 2-32 13-36 3-29 15-59 12 43 10 10 8h205z"/>
+        <path d="M405 39q7-1 12 5 4-6 12-7m11 12q4 0 7 4 4-5 10-5" fill="none" stroke="#356158" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </header>
+    <section aria-labelledby="contact">
+      <h2 id="contact">问题与反馈</h2>
+      <p>欢迎来信咨询游戏玩法、报告故障或提出功能建议。</p>
+      <div class="mail">
+        <a href="mailto:jinchen@terpmail.umd.edu?subject=%E3%80%8A%E5%B1%B1%E6%B5%B7%E7%BB%8F%C2%B7%E5%90%9E%E5%99%AC%E3%80%8BiOS%20%E6%B8%B8%E6%88%8F%E5%8F%8D%E9%A6%88">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/>
+          </svg>
+          邮件反馈
+        </a>
+        <address>jinchen@terpmail.umd.edu</address>
+      </div>
+      <aside>
+        <h3>如何报告故障</h3>
+        <ul>
+          <li>注明设备型号、iOS 版本和游戏版本。</li>
+          <li>描述出现问题前的操作和遇到的具体情况。</li>
+          <li>如有截图，请先遮挡个人信息。请勿发送密码或验证码。</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
