@@ -1,88 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
- <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#271719">
-  <meta name="description" content="在落日、月夜和雪山中自由对决。亲自操作 29 名角色，调节体重，闪避反击，挑战三关擂台赛。">
-  <link rel="canonical" href="https://jinchen.space/colosseum/">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="zh_CN">
-  <meta property="og:url" content="https://jinchen.space/colosseum/">
-  <meta property="og:title" content="斗兽场 · 你能连过三关吗？">
-  <meta property="og:description" content="操控东北虎，接连迎战斑鬣狗、非洲雄狮和棕熊。挑一条路线，邀好友比比谁先通关。">
-  <meta property="og:image" content="https://jinchen.space/colosseum/share-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="月夜斗兽场上，东北虎与非洲雄狮迎面对峙。你能连过三关吗？">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="./mark.svg">
-  <title>山海斗兽 · SH-01</title>
-   <script type="module" crossorigin src="./assets/index-uAx84bsE.js"></script>
-   <link rel="stylesheet" crossorigin href="./assets/index-xqydrVrH.css">
- </head>
- <body data-mode="setup">
-  <main id="game">
-   <div id="view"><canvas id="world" aria-label="三维斗兽场"></canvas><div class="shade"></div></div>
-   <header id="header">
-    <button id="shanhai" class="brand" aria-label="山海斗兽，进入吞噬试炼"><img src="./mark.svg" alt=""><span>山海斗兽<small>吞噬试炼 ▸</small></span></button>
-    <div id="modes">
-     <button id="venue" class="mode" aria-label="切换场地"></button>
-     <button id="practice" class="mode"><i data-icon="target"></i>新手训练</button>
-     <button id="strategy" class="mode"><i data-icon="sliders-horizontal"></i>战术<span id="planDot" hidden></span></button>
-     <button id="challenge" class="mode"><i data-icon="trophy"></i>挑战赛</button>
-    </div>
-    <nav>
-     <button id="ranking" class="tool" aria-label="排行榜"><i data-icon="crown"></i><span>排行</span></button>
-     <button id="history" class="tool"><i data-icon="History"></i><span>对战记录</span></button>
-     <button id="audio" class="tool" aria-label="关闭声音" title="关闭声音"><i data-icon="Volume2"></i></button>
-     <button id="gear" class="tool" aria-label="设置" title="设置"><i data-icon="Settings"></i></button>
-     <button id="full" class="tool" aria-label="切换全屏" title="切换全屏"><i data-icon="Maximize"></i></button>
-    </nav>
-   </header>
-   <div id="setup">
-    <div class="ruler" id="ruler" aria-hidden="true"></div>
-    <button class="nameplate" id="myself" title="编辑身体数据"><strong id="me"></strong><span id="mySize"></span><b></b></button>
-    <button class="nameplate" id="opponent"><strong id="name"></strong><span id="theirSize"></span><b></b></button>
-    <div id="versus" aria-label="对决">
-     <svg viewBox="0 0 78 40" shape-rendering="crispEdges" aria-hidden="true"><defs><linearGradient id="vsColor" x2="0" y2="1"><stop stop-color="#fff4ac"/><stop offset=".45" stop-color="#ffc14a"/><stop offset=".5" stop-color="#ff9827"/><stop offset="1" stop-color="#f8541f"/></linearGradient><path id="glyph" d="M10 6h10l3 18L34 6h10L25 33h-9zM47 6h23l-5 7H49l-1 4h12l4 4-4 8-4 4H32l5-7h15l2-4H42l-4-4 4-8z"/></defs>
-     <use href="#glyph" y="2" stroke="#2c1010" stroke-width="6"/><use href="#glyph" stroke="#321717" stroke-width="4" fill="url(#vsColor)"/>
-     <path fill="#ffe791" d="M10 6h10v2H10zM34 6h10v2H34zM47 6h23v2H47z"/></svg>
-    </div>
-    <section id="dock" class="frame">
-     <div id="left-panel" class="contestant"></div>
-     <div id="right-panel" class="contestant"></div>
-     <div class="shortcuts">
-      <button id="equal"><i data-icon="equal"></i>双方同重</button>
-      <button id="reset"><i data-icon="rotate-ccw"></i>恢复原重</button>
-      <button id="random"><i data-icon="dices"></i>随机体重</button>
-      <button id="shuffle"><i data-icon="shuffle"></i>随机对阵</button>
-     </div>
-     <div class="launch">
-      <button class="primary" id="manual"><i data-icon="gamepad-2"></i><b>亲自上场<small id="manualHint" hidden>强敌 · 你控制左方</small></b></button>
-      <button class="ghost" id="begin"><i data-icon="swords"></i>自动对决</button>
-     </div>
-    </section>
-   </div>
-   <section id="playback" hidden>
-    <div class="life" id="bars"><div><strong id="ally">我的分身</strong><meter min="0" max="100" value="100"></meter><progress max="100" value="100"></progress><span id="condition" hidden><b id="energy"></b><span id="actionState"></span></span></div><output id="clock"></output><div><strong id="foe"></strong><meter min="0" max="100" value="100"></meter><progress max="100" value="100"></progress></div></div>
-    <div id="bout"></div>
-    <div id="impact-left" class="impact"></div><div id="impact-right" class="impact"></div>
-    <div id="comment"></div>
-    <div id="transport" class="frame">
-     <button id="exit" aria-label="退出对决" title="退出对决"><i data-icon="LogOut"></i></button>
-     <button id="pause" aria-label="暂停或播放"><i data-icon="Pause"></i></button>
-     <output id="time"></output><input id="seek" type="range" min="0" max="60" value="0" step=".0166667" aria-label="回放进度">
-     <button id="rate">1×</button>
-     <button id="orbit"><i data-icon="Orbit"></i><span>自由视角</span></button>
-     <button id="hide" title="隐藏界面" aria-label="隐藏界面"><i data-icon="EyeOff"></i></button>
-    </div>
-   </section>
-   <section id="handpad" aria-label="手动对战"></section>
-   <button id="show" class="tool" aria-label="显示界面" hidden><i data-icon="Eye"></i></button>
-   <div id="toast" role="status"></div>
-   <div id="wait">正在进入斗兽场…</div>
-  </main>
-  <dialog id="dialog" class="frame"><div id="content"></div></dialog>
- </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wab+Nv94MwQTwkMZRhct7DaXMpgBF5j8GLlWngz9qMo='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>斗兽场已迁至新站 · Colosseum</title>
+<link rel="canonical" href="https://play.jinchen.space/colosseum/">
+<meta property="og:title" content="斗兽场 · Colosseum">
+<meta property="og:image" content="https://play.jinchen.space/colosseum/share-card.png">
+<style>
+body{margin:0;background:#271719;color:#fff3de;font:1rem/1.65 system-ui,sans-serif}
+main{max-width:33rem;margin:8vh auto;padding:1.5rem max(1.5rem,env(safe-area-inset-right)) 3rem max(1.5rem,env(safe-area-inset-left))}
+h1{font-size:1.55rem;line-height:1.35}p{margin:1rem 0}a{display:inline-block;padding:.8rem 1.2rem;border-radius:.5rem;background:#ffda9c;color:#301914;font-weight:700;text-decoration:none}
+a:focus-visible{outline:3px solid white;outline-offset:5px}small{display:block;margin-top:1rem;color:#ead5c3;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<h1>斗兽场已迁至新站</h1>
+<p id="notice" role="status">旧站记录不会自动转入新站。</p>
+<p>新站会使用自己的记录，首次进入可能创建新档。请保留这个浏览器的旧站数据。关闭标签页后，本次会话的设置和进度可能丢失。</p>
+<p lang="en">Colosseum has moved. Your previous records are not transferred. The new site uses its own saves. Keep the original site data. Closing this tab may discard session progress.</p>
+<a id="next" rel="noreferrer" href="https://play.jinchen.space/colosseum/">进入新站 · Continue</a>
+<small>如未自动跳转，可点击上方链接。若脚本被禁用，请仅将地址中的 jinchen.space 改为 play.jinchen.space，以保留邀请参数。</small>
+</main>
+<script>
+(() => {
+  'use strict';
+  const next = document.getElementById('next');
+  const notice = document.getElementById('notice');
+  const sync = () => {
+    const start = location.href.search(/[?#]/);
+    const suffix = start < 0 ? '' : location.href.slice(start);
+    next.href = 'https://play.jinchen.space/colosseum/' + suffix;
+  };
+  sync();
+  addEventListener('hashchange', sync);
+  if (self !== top || location.origin !== 'https://jinchen.space') return;
+  // Look at key names only. Never read, transfer or change a player's records.
+  function hasArenaKeys(storage) {
+    for (let i = 0, count = storage.length; i < count; i++) {
+      const key = storage.key(i);
+      if (key === null || key.startsWith('arena.sh01.')) return true;
+    }
+    return false;
+  }
+  try {
+    if (hasArenaKeys(localStorage) || hasArenaKeys(sessionStorage)) {
+      notice.textContent = '检测到旧站记录。继续只会打开新站，不会搬移或删除这些记录。';
+      return;
+    }
+  } catch {
+    notice.textContent = '无法检查旧站存储。请勿清除网站数据。继续不会迁移存档。';
+    return;
+  }
+  location.replace(next.href);
+})();
+</script>
+</body>
 </html>
